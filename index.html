@@ -47,7 +47,7 @@
   <div class="btns"><label class="tog"><input type="checkbox" id="dead" checked> Show dead ends</label><button class="btn" id="zout" type="button" aria-label="Zoom out">−</button><button class="btn" id="zin" type="button" aria-label="Zoom in">+</button><button class="btn" id="zfit" type="button">Fit width</button></div>
 </div>
 
-<div class="stage"><div class="stagehead"><span id="viewtitle"></span><span class="note" id="viewsub"></span></div><div class="scroller" id="scroller"><svg id="g" role="img" aria-label="Lineage tree"></svg></div></div>
+<div class="stage"><div class="stagehead"><button class="btn" type="button" id="stageback" hidden>← Back</button><span id="viewtitle"></span><span class="note" id="viewsub"></span></div><div class="scroller" id="scroller"><svg id="g" role="img" aria-label="Lineage tree"></svg></div></div>
 
 <section class="panel" id="detail" aria-live="polite">
     <h2>Pick a strain</h2>
@@ -114,6 +114,7 @@ function draw(){
     const cls='n '+n.src+(n.mine?' mine':'')+(id===focus?' focus':'')+(isWeb()&&lin&&!lin.has(id)?' dim':'');
     out+='<g class="'+cls+'" data-id="'+id+'" tabindex="0" role="button" aria-label="'+esc(n.label)+'"><rect x="'+x+'" y="'+y+'" width="'+o.width+'" height="'+o.height+'" rx="7"/><text x="'+o.x+'" y="'+o.y+'">'+esc(n.label)+'</text></g>'});
   svg.innerHTML=out;
+  document.getElementById('stageback').hidden=depth()<=0;
   document.getElementById('viewtitle').textContent=view==='all'?'Full web':view.startsWith('b:')?view.slice(2)+' web':byId[view].label+' pedigree';
   document.getElementById('viewsub').textContent=isWeb()?vis.size+' strains. Tap one to trace it, tap again to open its tree.':(vis.size-1)+' ancestors, oldest at top';
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.id===view)));
@@ -127,6 +128,7 @@ function onNode(id){
 }
 svg.addEventListener('click',e=>{const t=e.target.closest('.n');if(t)onNode(t.dataset.id);else if(isWeb()&&hlId){hlId=null;setHash(view);draw()}});
 svg.addEventListener('keydown',e=>{const t=e.target.closest('.n');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();onNode(t.dataset.id)}});
+document.getElementById('stageback').onclick=()=>history.back();
 document.getElementById('zin').onclick=()=>{scale=Math.min(1.6,(scale||1)*1.2);draw()};
 document.getElementById('zout').onclick=()=>{scale=Math.max(.2,(scale||1)/1.2);draw()};
 document.getElementById('zfit').onclick=()=>{const W=lastLayout.graph().width;scale=Math.min(1.2,(scroller.clientWidth-32)/W);draw()};
@@ -214,7 +216,11 @@ function syncFinder(){
   qb.value=view.startsWith('b:')?view.slice(2):(n&&n.breeder)||'';
   qs.value=(n&&!view.startsWith('b:')&&view!=='all')?n.label:'';
 }
-addEventListener('hashchange',()=>{const h=fromHash();if(!h)return;if(h.v!==view)setView(h.v);if(isWeb()&&h.h!==hlId){hlId=h.h;draw();detail(h.h)}});
+const initialView=view;
+addEventListener('hashchange',()=>{const h=fromHash()||{v:initialView,h:null};
+  if(h.v!==view){view=h.v;hlId=h.h;scale=null;try{localStorage.setItem('lw-view',view)}catch(e){}draw();detail(isWeb()?hlId:view)}
+  else if(isWeb()&&h.h!==hlId){hlId=h.h;draw();detail(h.h)}
+  else draw()});
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{scale=null;draw()},200)});
 draw();syncFinder();detail(isWeb()?hlId:view);
 });
