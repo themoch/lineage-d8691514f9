@@ -24,7 +24,7 @@
 </header>
 
 <div class="finder" id="finder">
-  <div class="ta ta-search"><label for="q">Search strains or breeders</label><input id="q" type="text" role="combobox" autocomplete="off" placeholder="Type a strain or breeder name…" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list"><ul id="q-list" role="listbox" hidden></ul></div>
+  <div class="ta ta-search"><label for="q">Search strains or breeders</label><input id="q" type="text" role="combobox" autocomplete="off" placeholder="Type any strain, ancestor or breeder…" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list"><ul id="q-list" role="listbox" hidden></ul></div>
   <div class="finder-row">
     <div class="ta"><label for="qb">Breeder</label><input id="qb" type="text" role="combobox" autocomplete="off" placeholder="Pick a breeder…" aria-expanded="false" aria-controls="qb-list" aria-autocomplete="list"><ul id="qb-list" role="listbox" hidden></ul></div>
     <div class="ta"><label for="qs">Strain from that breeder</label><input id="qs" type="text" role="combobox" autocomplete="off" placeholder="Pick a strain…" aria-expanded="false" aria-controls="qs-list" aria-autocomplete="list"><ul id="qs-list" role="listbox" hidden></ul></div>
@@ -179,8 +179,9 @@ function typeahead(input,getItems,onPick){
   function render(showAll){
     const q=norm(input.value.trim());
     const all=getItems();
-    items=(showAll||!q?all:all.filter(i=>norm(i.text).includes(q)||(i.hint&&norm(i.hint).includes(q))))
-      .sort((a,b)=>{const as=norm(a.text).startsWith(q)?0:1,bs=norm(b.text).startsWith(q)?0:1;return as-bs||a.text.localeCompare(b.text)}).slice(0,50);
+    // items flagged "more" (strains outside the collection) only appear once something is typed
+    items=(showAll||!q?all.filter(i=>!i.more):all.filter(i=>norm(i.text).includes(q)||(i.hint&&norm(i.hint).includes(q))))
+      .sort((a,b)=>{const as=norm(a.text).startsWith(q)?0:1,bs=norm(b.text).startsWith(q)?0:1;return as-bs||(a.more?1:0)-(b.more?1:0)||a.text.localeCompare(b.text)}).slice(0,50);
     act=items.length&&q?0:-1;
     list.innerHTML=items.length?items.map((i,k)=>'<li role="option" id="'+input.id+'-o'+k+'" data-k="'+k+'" aria-selected="'+(k===act)+'"><span>'+esc(i.text)+'</span>'+(i.tag?'<em>'+esc(i.tag)+'</em>':'')+'</li>').join(''):'<li class="none" role="presentation">No matches</li>';
     list.hidden=false;input.setAttribute('aria-expanded','true');mark();
@@ -206,7 +207,8 @@ const strainsOf=br=>mine.filter(m=>!br||byId[m].breeder===br);
 const goView=v=>{setView(v);document.getElementById('g').scrollIntoView({block:'nearest'})};
 typeahead(qIn,()=>[
   ...breeders.map(b=>({text:b,tag:'Breeder',v:'b:'+b})),
-  ...mine.map(m=>({text:byId[m].label,tag:byId[m].breeder,v:m}))
+  ...mine.map(m=>({text:byId[m].label,tag:byId[m].breeder,v:m})),
+  ...Object.values(byId).filter(n=>!n.mine).map(n=>({text:n.label,tag:'Not owned · '+tagFor(n.src)[0],v:n.id,more:true}))
 ],i=>{qIn.value='';qIn.blur();goView(i.v)});
 typeahead(qb,()=>breeders.map(b=>({text:b,tag:strainsOf(b).length+' strains',v:'b:'+b})),i=>{goView(i.v)});
 typeahead(qs,()=>{const br=view.startsWith('b:')?view.slice(2):(byId[view]&&byId[view].breeder)||'';
