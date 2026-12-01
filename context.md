@@ -5,7 +5,7 @@ Handoff notes for Claude Code. This is a family-tree site for Andrew's cannabis 
 ## What it is
 
 - One static page, `index.html`, hosted on GitHub Pages from this repo (`themoch/lineage-d8691514f9`)
-- Shows 40 strains in Andrew's collection from 12 breeders, each traced back as far as public sources go
+- Shows 49 strains in Andrew's collection from 17 breeders, each traced back as far as public sources go
 - Each tree reads top to bottom: oldest ancestors at the top, the collection strain at the bottom
 - Meant to be shared by link only. Not meant to be found through search.
 - The same page also exists as a private Claude artifact. That copy is separate and won't update from this repo.
@@ -94,6 +94,7 @@ Handoff notes for Claude Code. This is a family-tree site for Andrew's cannabis 
 - **Copa Genetics:** Salmon Creek Big Bud F2, Truffle Alert, Icy OG, Meigs OG
 - **Mass Medical:** Golden PuTang, Laos Landrace, Watermelon Hashplant, Valedictorian, Medi Pak, Golden Pineapple
 - **Hazeman Seeds:** Blue Tuna
+- **Added 2026-11-30 (Neptune Seed Bank order):** Zoju Yogurt (Zikigai Garden), Purple Cake and Orange Push Pop x Sunset Octane (Seed Junky Genetics), Sour Chillz (Capulator), Strawberry Clem (Crockett Family Farms), Crop Dust and Watermelon Zuntz (Bred by 42), Orange Stash V1 and Santa Cruz Dragon (Dragons Flame Genetics)
 - **Brisco's Beans:** Money Tree
 - **Andrew Moch (own crosses):** Fish Sticks (Blue Tuna x Icy OG), Bubble PAK (Bubble Gum x Medi Pak)
 

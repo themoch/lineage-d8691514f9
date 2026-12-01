@@ -758,5 +758,165 @@
  {
   "child": "bubblepak",
   "parent": "medipak"
+ },
+ {
+  "child": "zojuyogurt",
+  "parent": "zojuf216"
+ },
+ {
+  "child": "zojuyogurt",
+  "parent": "zikigai"
+ },
+ {
+  "child": "purplecake",
+  "parent": "grapepie"
+ },
+ {
+  "child": "purplecake",
+  "parent": "weddingcakef3"
+ },
+ {
+  "child": "grapepie",
+  "parent": "cherrypie"
+ },
+ {
+  "child": "grapepie",
+  "parent": "grapestomper"
+ },
+ {
+  "child": "weddingcakef3",
+  "parent": "weddingcake",
+  "kind": "sel"
+ },
+ {
+  "child": "opposo",
+  "parent": "orangepushpop"
+ },
+ {
+  "child": "opposo",
+  "parent": "sunsetoctane"
+ },
+ {
+  "child": "orangepushpop",
+  "parent": "orangecookies",
+  "kind": "dash"
+ },
+ {
+  "child": "orangepushpop",
+  "parent": "trianglekush",
+  "kind": "dash"
+ },
+ {
+  "child": "sunsetoctane",
+  "parent": "sunsetsherbet"
+ },
+ {
+  "child": "sunsetoctane",
+  "parent": "highoctane"
+ },
+ {
+  "child": "sourchillz",
+  "parent": "freezerburn"
+ },
+ {
+  "child": "sourchillz",
+  "parent": "chitral"
+ },
+ {
+  "child": "strawberryclem",
+  "parent": "strawberrybanana"
+ },
+ {
+  "child": "strawberryclem",
+  "parent": "clementine"
+ },
+ {
+  "child": "strawberrybanana",
+  "parent": "bananakush"
+ },
+ {
+  "child": "strawberrybanana",
+  "parent": "bubblegum"
+ },
+ {
+  "child": "clementine",
+  "parent": "tangie"
+ },
+ {
+  "child": "clementine",
+  "parent": "lemonskunk"
+ },
+ {
+  "child": "cropdust",
+  "parent": "lpc75"
+ },
+ {
+  "child": "cropdust",
+  "parent": "goldenlemon"
+ },
+ {
+  "child": "lpc75",
+  "parent": "sunsetsherbet",
+  "kind": "dash"
+ },
+ {
+  "child": "lpc75",
+  "parent": "nipog",
+  "kind": "dash"
+ },
+ {
+  "child": "orangestashv1",
+  "parent": "orangedreams1",
+  "kind": "sel"
+ },
+ {
+  "child": "orangestashv1",
+  "parent": "dragonsstashf2"
+ },
+ {
+  "child": "orangedreams1",
+  "parent": "bluedream"
+ },
+ {
+  "child": "orangedreams1",
+  "parent": "orangecrush"
+ },
+ {
+  "child": "scdragon",
+  "parent": "scbluedream"
+ },
+ {
+  "child": "scdragon",
+  "parent": "dragonsstashf2"
+ },
+ {
+  "child": "scbluedream",
+  "parent": "bluedream",
+  "kind": "sel"
+ },
+ {
+  "child": "wmzuntz",
+  "parent": "runtz"
+ },
+ {
+  "child": "wmzuntz",
+  "parent": "wmzpp"
+ },
+ {
+  "child": "runtz",
+  "parent": "zkittlez"
+ },
+ {
+  "child": "runtz",
+  "parent": "gelato25",
+  "kind": "dash"
+ },
+ {
+  "child": "wmzpp",
+  "parent": "wmskittlez"
+ },
+ {
+  "child": "wmzpp",
+  "parent": "purplepunch"
  }
 ]

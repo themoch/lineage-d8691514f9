@@ -698,5 +698,55 @@
   "aroma": "Bubble gum, sweet floral, berry",
   "blurb": "Bred by growers in Indiana; body-numbing high that eases pain while leaving the mind somewhat alert.",
   "src": "https://www.leafly.com/strains/bubble-gum"
+ },
+ "zojuyogurt": {
+  "seed": "Feminized, 6 seeds",
+  "blurb": "Official Zikigai Garden x Blackleaf collaboration. Neptune lists it out of stock at $100.",
+  "src": "https://neptuneseedbank.com/product/zoju-yogurt-zikigai-x-blackleaf-collab/"
+ },
+ "purplecake": {
+  "seed": "Regular, 10 seeds",
+  "blurb": "Seed Junky Genetics \"Last Chance\" release.",
+  "src": "https://neptuneseedbank.com/product/last-chance-seed-junky-purple-cake/"
+ },
+ "opposo": {
+  "seed": "Regular, 10 seeds",
+  "blurb": "Seed Junky Genetics \"Last Chance\" release.",
+  "src": "https://neptuneseedbank.com/product/last-chance-seed-junky-orange-push-pop-x-sunset-octane/"
+ },
+ "sourchillz": {
+  "seed": "Regular, 10 seeds",
+  "blurb": "Capulator release. Neptune spells the second parent \"Packistani Chitral Kush\".",
+  "src": "https://neptuneseedbank.com/product/capulator-sour-chillz/"
+ },
+ "strawberryclem": {
+  "seed": "Feminized, 6 seeds",
+  "flower": "60-70 days (pack label)",
+  "blurb": "Crockett Family Farms cross of Strawberry Banana and Clementine.",
+  "src": "https://neptuneseedbank.com/product/crockett-family-farms-strawberry-clem-f/"
+ },
+ "cropdust": {
+  "type": "Indica-leaning hybrid",
+  "seed": "Regular, 5 seeds",
+  "flower": "8-9 weeks",
+  "height": "Medium, sturdy branching",
+  "aroma": "Lemon cream, vanilla cake, earthy citrus funk",
+  "blurb": "Dense, frosty buds with strong resin; suited to solventless extraction per the vendor.",
+  "src": "https://neptuneseedbank.com/product/crop-dust-strain-seeds/"
+ },
+ "orangestashv1": {
+  "seed": "Regular, 10+ seeds",
+  "blurb": "Dragons Flame Genetics. Pack label says Orange Dreams #1; Neptune lists Orange Dreams x Dragons Stash F2. SeedFinder also lists a V1 as Orange Stash #1 x Dragons Stash F2 (red male), which conflicts.",
+  "src": "https://neptuneseedbank.com/product/dragons-flame-genetics-orange-stash-v1/",
+  "conflict": "SeedFinder lists Orange Stash V1 as Orange Stash [#1] x Dragons Stash F2 red male."
+ },
+ "scdragon": {
+  "seed": "Regular, 10 seeds",
+  "blurb": "Dragons Flame Genetics; came as a freebie with the order.",
+  "src": "https://neptuneseedbank.com/product/dragons-flame-genetics-santa-cruz-dragon/"
+ },
+ "wmzuntz": {
+  "seed": "Regular",
+  "blurb": "Bred by 42; cross taken from the pack label only."
  }
 }
