@@ -23,6 +23,14 @@
 <nav class="pages" aria-label="Pages"><a href="index.html" aria-current="page">Lineage web</a><a href="table.html">Lineage table</a><a href="breeding.html">Breeding read</a><a href="compare.html">Compare</a></nav>
 </header>
 
+<div class="finder" id="finder">
+  <div class="ta ta-search"><label for="q">Search strains or breeders</label><input id="q" type="text" role="combobox" autocomplete="off" placeholder="Type a strain or breeder name…" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list"><ul id="q-list" role="listbox" hidden></ul></div>
+  <div class="finder-row">
+    <div class="ta"><label for="qb">Breeder</label><input id="qb" type="text" role="combobox" autocomplete="off" placeholder="Pick a breeder…" aria-expanded="false" aria-controls="qb-list" aria-autocomplete="list"><ul id="qb-list" role="listbox" hidden></ul></div>
+    <div class="ta"><label for="qs">Strain from that breeder</label><input id="qs" type="text" role="combobox" autocomplete="off" placeholder="Pick a strain…" aria-expanded="false" aria-controls="qs-list" aria-autocomplete="list"><ul id="qs-list" role="listbox" hidden></ul></div>
+  </div>
+</div>
+
 <div class="chips" id="chips" role="group" aria-label="Your strains"></div>
 
 <div class="bar">
@@ -109,6 +117,7 @@ function draw(){
   document.getElementById('viewtitle').textContent=view==='all'?'Full web':view.startsWith('b:')?view.slice(2)+' web':byId[view].label+' pedigree';
   document.getElementById('viewsub').textContent=isWeb()?vis.size+' strains. Tap one to trace it, tap again to open its tree.':(vis.size-1)+' ancestors, oldest at top';
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.id===view)));
+  if(typeof syncFinder==='function')syncFinder();
   if(!isWeb()){requestAnimationFrame(()=>{scroller.scrollTop=0;const fx=g.node(view).x*scale;scroller.scrollLeft=Math.max(0,fx-scroller.clientWidth/2)})}
 }
 function setView(v){view=v;hlId=null;scale=null;try{localStorage.setItem('lw-view',v)}catch(e){}setHash(v);draw();detail(isWeb()?null:v)}
@@ -160,9 +169,54 @@ const top=document.createElement('div');top.className='chiprow';chips.appendChil
 const breeders=[...new Set(mine.map(m=>byId[m].breeder))].sort((a,b)=>a.localeCompare(b));
 breeders.forEach(br=>{const row=document.createElement('div');row.className='chiprow';const h=mk('b:'+br,br,'brd',row);h.title='Show the '+br+' web';
   mine.filter(m=>byId[m].breeder===br).forEach(id=>mk(id,byId[id].label,'',row));chips.appendChild(row)});
+
+// ---- typeahead finder: search box + breeder dropdown + strain-of-breeder dropdown ----
+function typeahead(input,getItems,onPick){
+  const list=document.getElementById(input.id+'-list');let items=[],act=-1;
+  const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  function render(showAll){
+    const q=norm(input.value.trim());
+    const all=getItems();
+    items=(showAll||!q?all:all.filter(i=>norm(i.text).includes(q)||(i.hint&&norm(i.hint).includes(q))))
+      .sort((a,b)=>{const as=norm(a.text).startsWith(q)?0:1,bs=norm(b.text).startsWith(q)?0:1;return as-bs||a.text.localeCompare(b.text)}).slice(0,50);
+    act=items.length&&q?0:-1;
+    list.innerHTML=items.length?items.map((i,k)=>'<li role="option" id="'+input.id+'-o'+k+'" data-k="'+k+'" aria-selected="'+(k===act)+'"><span>'+esc(i.text)+'</span>'+(i.tag?'<em>'+esc(i.tag)+'</em>':'')+'</li>').join(''):'<li class="none" role="presentation">No matches</li>';
+    list.hidden=false;input.setAttribute('aria-expanded','true');mark();
+  }
+  function mark(){list.querySelectorAll('[role=option]').forEach((o,k)=>{o.setAttribute('aria-selected',String(k===act));if(k===act){o.scrollIntoView({block:'nearest'});input.setAttribute('aria-activedescendant',o.id)}});if(act<0)input.removeAttribute('aria-activedescendant')}
+  function close(){list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant')}
+  function pick(k){const i=items[k];if(!i)return;close();onPick(i)}
+  input.addEventListener('input',()=>render(false));
+  input.addEventListener('focus',()=>{input.select();render(true)});
+  input.addEventListener('click',()=>{if(list.hidden)render(true)});
+  input.addEventListener('keydown',e=>{
+    if(e.key==='ArrowDown'){e.preventDefault();if(list.hidden)render(true);else{act=Math.min(items.length-1,act+1);mark()}}
+    else if(e.key==='ArrowUp'){e.preventDefault();act=Math.max(0,act-1);mark()}
+    else if(e.key==='Enter'){if(!list.hidden&&act>=0){e.preventDefault();pick(act)}}
+    else if(e.key==='Escape'){close()}
+  });
+  list.addEventListener('mousedown',e=>{e.preventDefault();const li=e.target.closest('[role=option]');if(li)pick(+li.dataset.k)});
+  input.addEventListener('blur',close);
+  return {close};
+}
+const qIn=document.getElementById('q'),qb=document.getElementById('qb'),qs=document.getElementById('qs');
+const strainsOf=br=>mine.filter(m=>!br||byId[m].breeder===br);
+const goView=v=>{setView(v);document.getElementById('g').scrollIntoView({block:'nearest'})};
+typeahead(qIn,()=>[
+  ...breeders.map(b=>({text:b,tag:'Breeder',v:'b:'+b})),
+  ...mine.map(m=>({text:byId[m].label,tag:byId[m].breeder,v:m}))
+],i=>{qIn.value='';qIn.blur();goView(i.v)});
+typeahead(qb,()=>breeders.map(b=>({text:b,tag:strainsOf(b).length+' strains',v:'b:'+b})),i=>{goView(i.v)});
+typeahead(qs,()=>{const br=view.startsWith('b:')?view.slice(2):(byId[view]&&byId[view].breeder)||'';
+  return strainsOf(br).map(m=>({text:byId[m].label,tag:br?'':byId[m].breeder,v:m}))},i=>{goView(i.v)});
+function syncFinder(){
+  const n=byId[view];
+  qb.value=view.startsWith('b:')?view.slice(2):(n&&n.breeder)||'';
+  qs.value=(n&&!view.startsWith('b:')&&view!=='all')?n.label:'';
+}
 addEventListener('hashchange',()=>{const h=fromHash();if(!h)return;if(h.v!==view)setView(h.v);if(isWeb()&&h.h!==hlId){hlId=h.h;draw();detail(h.h)}});
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{scale=null;draw()},200)});
-draw();detail(isWeb()?hlId:view);
+draw();syncFinder();detail(isWeb()?hlId:view);
 });
 
 </script>

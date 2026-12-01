@@ -137,3 +137,20 @@ table.cmptbl thead th{font:600 13px var(--f-display);letter-spacing:0;text-trans
 table.cmptbl th.ha{color:var(--ca)} table.cmptbl th.hb{color:var(--cb)}
 table.cmptbl{min-width:0}
 table.cmptbl tr.diff td,table.cmptbl tr.diff th{background:color-mix(in srgb,var(--hl) 10%,transparent)}
+
+/* typeahead finder */
+.finder{display:grid;gap:12px}
+.finder-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:620px){.finder-row{grid-template-columns:minmax(0,1fr)}}
+.ta{position:relative;min-width:0}
+.ta label{display:block;font:500 12px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.ta input{width:100%;font:400 15px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+.ta input:focus{outline:2px solid var(--hl);outline-offset:1px;border-color:var(--hl)}
+.ta ul{position:absolute;z-index:20;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;max-height:300px;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.ta li{display:flex;justify-content:space-between;gap:12px;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:14px}
+.ta li em{font-style:normal;color:var(--muted);font-size:12px;white-space:nowrap}
+.ta li[aria-selected="true"],.ta li:hover{background:var(--mine);color:var(--mine-ink)}
+.ta li[aria-selected="true"] em,.ta li:hover em{color:inherit;opacity:.8}
+.ta li.none{cursor:default;color:var(--muted)}
+.ta li.none:hover{background:none;color:var(--muted)}
+
