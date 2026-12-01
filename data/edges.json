@@ -815,14 +815,6 @@
   "parent": "highoctane"
  },
  {
-  "child": "sourchillz",
-  "parent": "freezerburn"
- },
- {
-  "child": "sourchillz",
-  "parent": "chitral"
- },
- {
   "child": "strawberryclem",
   "parent": "strawberrybanana"
  },
@@ -918,5 +910,269 @@
  {
   "child": "wmzpp",
   "parent": "purplepunch"
+ },
+ {
+  "child": "freezerburn",
+  "parent": "mac1",
+  "kind": "dash"
+ },
+ {
+  "child": "freezerburn",
+  "parent": "sldmiracle",
+  "kind": "dash"
+ },
+ {
+  "child": "mac1",
+  "parent": "mac",
+  "kind": "sel"
+ },
+ {
+  "child": "mac",
+  "parent": "aliencookies"
+ },
+ {
+  "child": "mac",
+  "parent": "miracle"
+ },
+ {
+  "child": "aliencookies",
+  "parent": "gsc"
+ },
+ {
+  "child": "aliencookies",
+  "parent": "aliendawg"
+ },
+ {
+  "child": "aliendawg",
+  "parent": "chemdog"
+ },
+ {
+  "child": "aliendawg",
+  "parent": "alientech"
+ },
+ {
+  "child": "miracle",
+  "parent": "colombian"
+ },
+ {
+  "child": "miracle",
+  "parent": "starfighter"
+ },
+ {
+  "child": "starfighter",
+  "parent": "lemonaliendawg"
+ },
+ {
+  "child": "starfighter",
+  "parent": "tahoealien"
+ },
+ {
+  "child": "sldmiracle",
+  "parent": "superlemondawg"
+ },
+ {
+  "child": "sldmiracle",
+  "parent": "miracle"
+ },
+ {
+  "child": "superlemondawg",
+  "parent": "aliendawg"
+ },
+ {
+  "child": "superlemondawg",
+  "parent": "lemonkush"
+ },
+ {
+  "child": "chillz",
+  "parent": "freezerburn"
+ },
+ {
+  "child": "chillz",
+  "parent": "chitral"
+ },
+ {
+  "child": "sourchillz",
+  "parent": "sourdmix"
+ },
+ {
+  "child": "sourchillz",
+  "parent": "chillz"
+ },
+ {
+  "child": "sourdchem91",
+  "parent": "sourdiesel"
+ },
+ {
+  "child": "sourdchem91",
+  "parent": "chem91"
+ },
+ {
+  "child": "sourdmix",
+  "parent": "sourdchem91"
+ },
+ {
+  "child": "sourdmix",
+  "parent": "ecsddnl"
+ },
+ {
+  "child": "cherrypie",
+  "parent": "durbanpoison"
+ },
+ {
+  "child": "cherrypie",
+  "parent": "gdp"
+ },
+ {
+  "child": "gdp",
+  "parent": "purpleurkle"
+ },
+ {
+  "child": "gdp",
+  "parent": "bigbud"
+ },
+ {
+  "child": "weddingcake",
+  "parent": "trianglekush",
+  "kind": "dash"
+ },
+ {
+  "child": "weddingcake",
+  "parent": "animalmintz",
+  "kind": "dash"
+ },
+ {
+  "child": "highoctane",
+  "parent": "ogkush",
+  "kind": "sel"
+ },
+ {
+  "child": "orangecookies",
+  "parent": "gsc"
+ },
+ {
+  "child": "orangecookies",
+  "parent": "orangejuice"
+ },
+ {
+  "child": "bananakush",
+  "parent": "ghostog"
+ },
+ {
+  "child": "bananakush",
+  "parent": "skunkhaze"
+ },
+ {
+  "child": "lemonskunk",
+  "parent": "lvlemonskunk"
+ },
+ {
+  "child": "lemonskunk",
+  "parent": "skunk"
+ },
+ {
+  "child": "goldenlemon",
+  "parent": "lemonskunk"
+ },
+ {
+  "child": "goldenlemon",
+  "parent": "kosherjewgold",
+  "kind": "dash"
+ },
+ {
+  "child": "orangecrush",
+  "parent": "calorange"
+ },
+ {
+  "child": "orangecrush",
+  "parent": "blueberry"
+ },
+ {
+  "child": "dragonsstashf2",
+  "parent": "hdblues"
+ },
+ {
+  "child": "dragonsstashf2",
+  "parent": "orangeogsr71"
+ },
+ {
+  "child": "hdblues",
+  "parent": "dlcss"
+ },
+ {
+  "child": "hdblues",
+  "parent": "bluelotus"
+ },
+ {
+  "child": "dlcss",
+  "parent": "dreamlotus"
+ },
+ {
+  "child": "dlcss",
+  "parent": "criticalsensistar"
+ },
+ {
+  "child": "dreamlotus",
+  "parent": "bluedream"
+ },
+ {
+  "child": "dreamlotus",
+  "parent": "snowlotus"
+ },
+ {
+  "child": "wmskittlez",
+  "parent": "wmzumzum",
+  "kind": "dash"
+ },
+ {
+  "child": "wmskittlez",
+  "parent": "ogeddy",
+  "kind": "dash"
+ },
+ {
+  "child": "wmzumzum",
+  "parent": "zkittlez"
+ },
+ {
+  "child": "wmzumzum",
+  "parent": "adonai"
+ },
+ {
+  "child": "zikigai",
+  "parent": "zkittlez",
+  "kind": "dash"
+ },
+ {
+  "child": "zikigai",
+  "parent": "rainbowbelts2",
+  "kind": "dash"
+ },
+ {
+  "child": "rainbowbelts2",
+  "parent": "rainbowbelts",
+  "kind": "sel"
+ },
+ {
+  "child": "rainbowbelts",
+  "parent": "zkittlez"
+ },
+ {
+  "child": "rainbowbelts",
+  "parent": "mb75"
+ },
+ {
+  "child": "purplepunch",
+  "parent": "larryog"
+ },
+ {
+  "child": "purplepunch",
+  "parent": "gdp"
+ },
+ {
+  "child": "larryog",
+  "parent": "ogkush"
+ },
+ {
+  "child": "larryog",
+  "parent": "sourdiesel"
  }
 ]

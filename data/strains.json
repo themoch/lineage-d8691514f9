@@ -644,8 +644,8 @@
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Seed Junky cut. Parentage is disputed (Triangle Kush x Animal Mints, or Cherry Pie x GSC), so not traced further",
-  "url": "",
+  "cross": "Seed Junky cut. SeedFinder: Triangle Mints #23 = Triangle Kush x Animal Mints. Others say Cherry Pie x GSC, so drawn dashed",
+  "url": "https://seedfinder.eu/en/strain-info/wedding-cake/seed-junky-genetics/genealogy",
   "breeder": ""
  },
  {
@@ -1421,12 +1421,12 @@
  {
   "id": "purplepunch",
   "label": "Purple Punch",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Larry OG x Granddaddy Purple; treated as founder",
-  "url": "",
+  "cross": "Larry OG x Granddaddy Purple (SeedFinder, Royal Queen Seeds entry)",
+  "url": "https://seedfinder.eu/en/strain-info/purple-punch/royal-queen-seeds/genealogy",
   "breeder": ""
  },
  {
@@ -1832,7 +1832,7 @@
   "mine": true,
   "flower": "",
   "aroma": "",
-  "cross": "Freezerburn x Packistani Chitral Kush",
+  "cross": "((Sour D AJ cut x Chem 91) x (East Coast Sour D x D-DNL)) x Chillz per SeedFinder. Neptune lists Freezerburn x Pakistani Chitral Kush, which SeedFinder gives as Chillz, the second parent",
   "url": "https://neptuneseedbank.com/product/capulator-sour-chillz/",
   "breeder": "Capulator"
  },
@@ -1909,8 +1909,8 @@
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not confirmed for this cross. Archive Seed Bank's Zikigai is Original Z x Rainbow Belts 2.0 (SeedFinder), likely but unconfirmed to be the same line",
-  "url": "",
+  "cross": "The Original Z x Rainbow Belts 2.0 (SeedFinder: Archive Seed Bank / Raw Genetics). Not confirmed to be the same Zikigai in this collab, so drawn dashed",
+  "url": "https://seedfinder.eu/en/strain-info/zikigai/archive-seed-bank/genealogy",
   "breeder": ""
  },
  {
@@ -1921,18 +1921,18 @@
   "flower": "",
   "aroma": "",
   "cross": "Cherry Pie x Grape Stomper",
-  "url": "",
+  "url": "https://seedfinder.eu/en/strain-info/grape-pie/unknown-or-legendary/genealogy",
   "breeder": ""
  },
  {
   "id": "cherrypie",
   "label": "Cherry Pie",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Durban Poison x GDP per one SeedFinder tree; treated as founder",
-  "url": "",
+  "cross": "Durban Poison x Granddaddy Purple (SeedFinder, clone-only)",
+  "url": "https://seedfinder.eu/en/strain-info/cherry-pie/clone-only-strains/genealogy",
   "breeder": ""
  },
  {
@@ -1954,18 +1954,18 @@
   "flower": "",
   "aroma": "",
   "cross": "Orange Cookies x Triangle Kush (BX2), per a Leafly listing; breeder Seed Junky Genetics",
-  "url": "",
+  "url": "https://seedfinder.eu/en/strain-info/orange-push-pop/seed-junky-genetics/genealogy",
   "breeder": ""
  },
  {
   "id": "orangecookies",
   "label": "Orange Cookies",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not researched",
-  "url": "",
+  "cross": "GSC x Orange Juice (SeedFinder, as used in Orange Push Pop). Relentless Genetics' Orange Cookies is Forum Cookies x Agent Orange instead",
+  "url": "https://seedfinder.eu/en/strain-info/orange-push-pop/seed-junky-genetics/genealogy",
   "breeder": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not researched",
-  "url": "",
+  "cross": "Emerald Triangle unknown x Hindu Kush, same as OG Kush (SeedFinder, clone-only); founder",
+  "url": "https://seedfinder.eu/en/strain-info/triangle-kush/clone-only-strains/genealogy",
   "breeder": ""
  },
  {
@@ -1987,29 +1987,29 @@
   "flower": "",
   "aroma": "",
   "cross": "Sunset Sherbet x High Octane OG BX3 (Seed Junky Genetics, per Leafly)",
-  "url": "",
+  "url": "https://seedfinder.eu/en/strain-info/sunset-octane/seed-junky-genetics/genealogy",
   "breeder": ""
  },
  {
   "id": "highoctane",
   "label": "High Octane OG BX3",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not found",
-  "url": "",
+  "cross": "High Octane OG is the OG Kush \"Heirloom\" cut (SeedFinder); BX3 by Seed Junky",
+  "url": "https://seedfinder.eu/en/strain-info/high-octane-og/clone-only-strains/genealogy",
   "breeder": ""
  },
  {
   "id": "freezerburn",
   "label": "Freezerburn",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "MAC1 x (Super Lemon Dawg x Miracle) per SeedFinder; sources disagree, so not traced further",
-  "url": "",
+  "cross": "MAC 1 x (Super Lemon Dawg x Miracle). SeedFinder marks it \"probably\", so drawn dashed",
+  "url": "https://seedfinder.eu/en/strain-info/freezerburn/unknown-or-legendary/genealogy",
   "breeder": ""
  },
  {
@@ -2037,12 +2037,12 @@
  {
   "id": "bananakush",
   "label": "Banana Kush",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Crockett Family Farms; parentage not researched",
-  "url": "",
+  "cross": "Ghost OG x (Skunk x Haze) (Crockett Family Farms, SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/banana-kush/crockett-family-farms/genealogy",
   "breeder": ""
  },
  {
@@ -2053,18 +2053,18 @@
   "flower": "",
   "aroma": "",
   "cross": "Tangie x Lemon Skunk (Crockett Family Farms)",
-  "url": "",
+  "url": "https://seedfinder.eu/en/strain-info/clementine/crockett-family-farms/genealogy",
   "breeder": ""
  },
  {
   "id": "lemonskunk",
   "label": "Lemon Skunk",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not researched",
-  "url": "",
+  "cross": "Las Vegas Lemon Skunk x Skunk (DNA Genetics, SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/lemon-skunk/dna-genetics-seeds/genealogy",
   "breeder": ""
  },
  {
@@ -2085,19 +2085,19 @@
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not found",
+  "cross": "SeedFinder lists it only as \"Unknown Indica (Nip OG)\"; parentage not found",
   "url": "",
   "breeder": ""
  },
  {
   "id": "goldenlemon",
-  "label": "Golden Lemon",
-  "source": "unknown",
+  "label": "Golden Lemons",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not found",
-  "url": "",
+  "cross": "Lemon Skunk x Kosher Kush (Crockett Family Farms) or Jew Gold x Lemon Skunk (DNA Genetics), both on SeedFinder. Lemon Skunk is in both",
+  "url": "https://seedfinder.eu/en/strain-info/golden-lemons/crockett-family-farms/genealogy",
   "breeder": ""
  },
  {
@@ -2114,23 +2114,23 @@
  {
   "id": "orangecrush",
   "label": "Orange Crush",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not researched",
-  "url": "",
+  "cross": "California Orange x Blueberry (BC Growers Association, SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/orange-crush/bc-growers-association/genealogy",
   "breeder": ""
  },
  {
   "id": "dragonsstashf2",
   "label": "Dragons Stash F2",
-  "source": "unknown",
+  "source": "offsite",
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Dragons Flame Genetics line; parentage not found",
-  "url": "",
+  "cross": "Dragons Stash = Hard Dick Blues x (Orange OG x SR-71) (Dragons Flame Genetics, SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/dragons-stash/dragons-flame-genetics/genealogy",
   "breeder": ""
  },
  {
@@ -2151,7 +2151,7 @@
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Zkittlez x Gelato (commonly cited)",
+  "cross": "Zkittlez (The Original Z) x Gelato (SeedFinder)",
   "url": "",
   "breeder": ""
  },
@@ -2173,7 +2173,381 @@
   "mine": false,
   "flower": "",
   "aroma": "",
-  "cross": "Parentage not researched",
+  "cross": "Likely Watermelon Zkittlez: Watermelon Zum Zum x OG Eddy per SeedFinder (Dying Breed, \"probably\"). Not confirmed to be the same line Bred by 42 used, so drawn dashed",
+  "url": "https://seedfinder.eu/en/strain-info/watermelon-zkittlez/dying-breed-seeds/genealogy",
+  "breeder": ""
+ },
+ {
+  "id": "sldmiracle",
+  "label": "Super Lemon Dawg x Miracle",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Unnamed intermediate cross (SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "mac1",
+  "label": "MAC 1",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Selection of MAC (SeedFinder: MAC x unknown)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "mac",
+  "label": "MAC (Miracle Alien Cookies)",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Alien Cookies x Miracle (Capulator, SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/mac/capulator/genealogy",
+  "breeder": ""
+ },
+ {
+  "id": "aliencookies",
+  "label": "Alien Cookies",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Forum GSC x Aliendawg F4 (SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "aliendawg",
+  "label": "Aliendawg",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Chemdawg D x Alien Technology (SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "alientech",
+  "label": "Alien Technology",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Afghan landrace selection; founder",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "miracle",
+  "label": "Miracle",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Colombian x Starfighter (SeedFinder; Capulator's \"Miracle Burn\" lists it this way)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "colombian",
+  "label": "Colombian",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Landrace sativa; founder",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "starfighter",
+  "label": "Starfighter",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Lemon Alien Dawg x Tahoe Alien (Exotic Genetix, SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "lemonaliendawg",
+  "label": "Lemon Alien Dawg",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Alien Dog (Cherry pheno) x Lemon Kush per SeedFinder; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "tahoealien",
+  "label": "Tahoe Alien",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Tahoe OG x Alien Kush F1 per SeedFinder; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "superlemondawg",
+  "label": "Super Lemon Dawg",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Alien Dawg x Lemon Kush (SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "lemonkush",
+  "label": "Lemon Kush",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Las Vegas Lemon Skunk x The OG #18 per SeedFinder; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "chillz",
+  "label": "Chillz",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Freezerburn x Pakistani Chitral Kush (Capulator, clone-only)",
+  "url": "https://seedfinder.eu/en/strain-info/chillz/capulator/genealogy",
+  "breeder": ""
+ },
+ {
+  "id": "sourdmix",
+  "label": "(Sour D x Chem 91) x (ECSD x D-DNL)",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Unnamed intermediate cross (Capulator, SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "sourdchem91",
+  "label": "Sour D (AJ cut) x Chem 91",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Unnamed intermediate cross",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "ecsddnl",
+  "label": "East Coast Sour D x D-DNL",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Unnamed intermediate cross; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "durbanpoison",
+  "label": "Durban Poison",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "South African landrace sativa; founder",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "gdp",
+  "label": "Granddaddy Purple",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Purple Urkle x Big Bud (SeedFinder, \"probably\")",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "orangejuice",
+  "label": "Orange Juice",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "(California Orange x OG Kush) x unknown per SeedFinder; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "lvlemonskunk",
+  "label": "Las Vegas Lemon Skunk",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Clone-only; founder",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "kosherjewgold",
+  "label": "Kosher Kush / Jew Gold",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Second parent differs by breeder; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "hdblues",
+  "label": "Hard Dick Blues",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "(Dream Lotus x Critical Sensi Star) x Blue Lotus (Dragons Flame Genetics, SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/hard-dick-blues/dragons-flame-genetics/genealogy",
+  "breeder": ""
+ },
+ {
+  "id": "orangeogsr71",
+  "label": "Orange OG x SR-71",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Unnamed intermediate cross; not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "dlcss",
+  "label": "Dream Lotus x Critical Sensi Star",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Unnamed intermediate cross",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "bluelotus",
+  "label": "Blue Lotus",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "dreamlotus",
+  "label": "Dream Lotus",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Blue Dream x Snow Lotus (SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "criticalsensistar",
+  "label": "Critical Sensi Star",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "wmzumzum",
+  "label": "Watermelon Zum Zum",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "The Original Z x Adonai (SeedFinder, \"probably\")",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "ogeddy",
+  "label": "OG Eddy",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "adonai",
+  "label": "Adonai",
+  "source": "unknown",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Not traced further",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "rainbowbelts2",
+  "label": "Rainbow Belts 2.0",
+  "source": "archive",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Rainbow Belts #20 x Rainbow Belts F1 (SeedFinder)",
+  "url": "https://seedfinder.eu/en/strain-info/rainbow-belts-2-0/archive-seed-bank/genealogy",
+  "breeder": ""
+ },
+ {
+  "id": "rainbowbelts",
+  "label": "Rainbow Belts",
+  "source": "archive",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "Zkittlez x Moonbow #75 (SeedFinder)",
+  "url": "",
+  "breeder": ""
+ },
+ {
+  "id": "larryog",
+  "label": "Larry OG",
+  "source": "offsite",
+  "mine": false,
+  "flower": "",
+  "aroma": "",
+  "cross": "OG Kush (Lemon Larry cut) x Sour Diesel IBL (SeedFinder). The IBL is Sour Diesel x Double Sour Diesel, drawn here as Sour Diesel",
   "url": "",
   "breeder": ""
  }

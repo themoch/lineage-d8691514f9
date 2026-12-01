@@ -716,8 +716,9 @@
  },
  "sourchillz": {
   "seed": "Regular, 10 seeds",
-  "blurb": "Capulator release. Neptune spells the second parent \"Packistani Chitral Kush\".",
-  "src": "https://neptuneseedbank.com/product/capulator-sour-chillz/"
+  "blurb": "Capulator release. The tree follows SeedFinder, where Neptune's listed cross is the Chillz parent.",
+  "src": "https://neptuneseedbank.com/product/capulator-sour-chillz/",
+  "conflict": "SeedFinder lists Sour Chillz as ((Sour D AJ x Chem 91) x (East Coast Sour D x D-DNL)) x Chillz. Neptune's Freezerburn x Pakistani Chitral Kush is Chillz itself."
  },
  "strawberryclem": {
   "seed": "Feminized, 6 seeds",
@@ -732,7 +733,8 @@
   "height": "Medium, sturdy branching",
   "aroma": "Lemon cream, vanilla cake, earthy citrus funk",
   "blurb": "Dense, frosty buds with strong resin; suited to solventless extraction per the vendor.",
-  "src": "https://neptuneseedbank.com/product/crop-dust-strain-seeds/"
+  "src": "https://neptuneseedbank.com/product/crop-dust-strain-seeds/",
+  "conflict": "SeedFinder lists the first parent as LPC (London Pound Cake), not specifically #75."
  },
  "orangestashv1": {
   "seed": "Regular, 10+ seeds",
@@ -747,6 +749,7 @@
  },
  "wmzuntz": {
   "seed": "Regular",
-  "blurb": "Bred by 42; cross taken from the pack label only."
+  "blurb": "Bred by 42. SeedFinder lists the same three parents as the pack label, without saying how the 3-way cross is grouped.",
+  "src": "https://seedfinder.eu/en/strain-info/watermelon-zuntz/bred-by-42/genealogy"
  }
 }

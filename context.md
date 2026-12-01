@@ -109,7 +109,9 @@ Handoff notes for Claude Code. This is a family-tree site for Andrew's cannabis 
 - **Golden Pineapple:** Andrew wrote (C99 x White Widow) x PuTang. SeedFinder calls that cross Golden PuTang and lists Golden Pineapple as C99 x White Widow. The tree follows SeedFinder. Confirm with Andrew.
 - **Medusa:** uses Andrew's lineage (Pure Kush x Mendo Breath), not Nirvana Seeds' Medusa
 - **Diablo:** the breeder also credits a South African sativa that SeedFinder's tree doesn't show. The tree follows SeedFinder.
-- **Wedding Cake:** parentage is disputed (Triangle Kush x Animal Mints vs Cherry Pie x GSC). Left as a dead end.
+- **Wedding Cake:** parentage is disputed (Triangle Kush x Animal Mints vs Cherry Pie x GSC). Drawn as dashed links to Triangle Kush and Animal Mintz, per SeedFinder's Seed Junky entry.
+- **Sour Chillz (2026-12-01):** Neptune lists Freezerburn x Pakistani Chitral Kush, but SeedFinder gives that as Capulator's *Chillz*, and Sour Chillz as ((Sour D AJ x Chem 91) x (East Coast Sour D x D-DNL)) x Chillz. The tree follows SeedFinder. Confirm with Andrew.
+- **Neptune-order ancestors (2026-12-01):** dead ends filled from SeedFinder genealogy: Freezerburn (MAC 1 x (Super Lemon Dawg x Miracle), dashed), Cherry Pie, Orange Cookies (GSC x Orange Juice), High Octane OG (OG Kush cut), Banana Kush, Lemon Skunk, Golden Lemons (second parent differs by breeder, dashed), Orange Crush, Dragons Stash, Watermelon Skittlez (dashed), Zikigai (dashed) and Purple Punch (Larry OG x Granddaddy Purple, from SeedFinder's Royal Queen Seeds entry). Deeper ancestors are marked "not traced further".
 - **Widely reported, not breeder-confirmed:**
   - White Truffle = a Gorilla Butter pheno
   - Gorilla Butter = GG4 x Peanut Butter Breath
