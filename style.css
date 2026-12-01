@@ -154,3 +154,6 @@ table.cmptbl tr.diff td,table.cmptbl tr.diff th{background:color-mix(in srgb,var
 .ta li.none{cursor:default;color:var(--muted)}
 .ta li.none:hover{background:none;color:var(--muted)}
 
+.chipbox>summary{cursor:pointer;font:500 13px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:4px 0}
+.chipbox>summary:hover{color:var(--ink)}
+.chipbox[open]>summary{margin-bottom:8px}
